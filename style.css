@@ -1,0 +1,95 @@
+body {
+           text-align: center;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: sans-serif;
+    background: rgba(153, 82, 64, 0.411);
+    
+        }
+        
+    .calculator {
+    max-width: 260px;
+    padding: 22px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-gap: 20px;
+    border-radius: 10px;
+    background-color: #494949;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19);
+        }
+        
+    .display {
+            width: 83.5%;
+            height: 56px;
+            text-align: right;
+             padding: 10px;
+            font-size: 30px;
+            grid-column: span 4;
+            margin-bottom: 10px;
+             border-radius: 5px;
+            border: none;
+            box-sizing: border-box;
+            color: rgba(255, 255,255, 255);
+            background-color: rgba(18, 19, 19, 0.8)
+        }
+        
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-gap: 15px;
+        }
+        
+        button {
+            padding: 20px;
+            font-size: 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background-color: #555;
+            color: white;
+            transition: background-color 0.2s;
+        }
+        
+        button:hover {
+            background-color: #777;
+        }
+        
+        button.operator {
+            background-color: #23795f;
+        }
+        
+        .number-btn , .operator-btn {
+         width: 38px;
+         font-size: 20px;
+          border: none;
+          border-radius: 5px;
+          background-color: rgb(18, 28,40);
+         color: white;
+         box-shadow: -1px 1px 30px -5px rgb(0, 0,0, 0.2);
+
+
+
+}
+        
+        button.clear {
+             grid-column: span 2;
+             color: #64faff;
+             background-color: rgb(18, 28, 40);
+        }
+        
+        button.clear:hover {
+            background-color: #c5c5c5;
+        }
+        
+        button.equals {
+            grid-column: span 2;
+    background-color: rgb(201, 166, 91);
+    color : white;
+        }
+        
+        button.equals:hover {
+            background-color: #ffaa33;
+        }
